@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: webauthn
-  version: "3.0.1"
+  version: "3.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/webauthn-${{ version }}.tar.gz
-  sha256: da862342c91fc03fbcf9a89cee7346e55c56f8b93fbaf66cfe8a55e2f0a05f6c
+  sha256: 257daec7a08ec0afb3207616b6f681f58ec6eb283b5694da773a05c6c7a79222
 
 build:
   number: 0
